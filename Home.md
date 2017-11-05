@@ -37,3 +37,5 @@ instead of creating methods on each instance declare it as
 Person.prototype.isRunning = function(){
  return true;
 }
+
+closure in js
