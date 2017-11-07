@@ -15,6 +15,8 @@ apply(thisArg, [a, b, c, d]) //same as call but with args as array
 
 bind is same as apply i.e. thisArg with parameters, but it returns a method with context set.
 
+
+
 context in which a method executes can be different from where its declared. e.g. setTimeout function will be executed in global context
 one sol is in setTimeout (function(){//something here}.bind(this), timeoutinterval)
 
@@ -38,4 +40,6 @@ Person.prototype.isRunning = function(){
  return true;
 }
 
-closure in js
+closure in 
+
+Arrow function can help resolve problem of lexical scope 
