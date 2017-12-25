@@ -17,6 +17,9 @@ bind is same as apply i.e. thisArg with parameters, but it returns a method with
 
 
 
+
+
+
 context in which a method executes can be different from where its declared. e.g. setTimeout function will be executed in global context
 one sol is in setTimeout (function(){//something here}.bind(this), timeoutinterval)
 
@@ -43,3 +46,6 @@ Person.prototype.isRunning = function(){
 closure in 
 
 Arrow function can help resolve problem of lexical scope 
+
+https://nodejs.org/api/
+https://www.npmjs.com
